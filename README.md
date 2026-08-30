@@ -25,3 +25,8 @@ This project was built to strengthen basic programming concepts such as loops, c
 * Add file storage (save data permanently)
 * Build GUI using Tkinter
 * Add database integration
+## 👨‍💻 Author
+Parth Dwivedi
+
+## 🔗 GitHub
+https://github.com/parth147d-ux
